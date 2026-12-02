@@ -12,13 +12,65 @@ WORKERS = max(1, min(int(os.getenv('BB_WORKERS', '4')), 6))
 MIN_TURNOVER = 2_000_000_000
 
 
+UNIVERSE_CACHE = OUT / 'universe.csv'
+UNIVERSE_META = {'source': None, 'cached': False, 'count': 0}
+
+
+def normalize_universe(stocks):
+    """Accept only a recognizable, sufficiently populated KOSPI/KOSDAQ listing."""
+    if stocks is None or stocks.empty:
+        raise ValueError('종목 목록이 비어 있습니다.')
+    stocks = stocks.copy()
+    code_col = next((c for c in ('Code', 'Symbol') if c in stocks.columns), None)
+    if code_col is None or 'Name' not in stocks.columns or 'Market' not in stocks.columns:
+        raise ValueError(f'필수 종목 열 누락: {list(stocks.columns)}')
+    stocks['Market'] = stocks['Market'].astype(str).str.upper().str.strip()
+    stocks = stocks[stocks['Market'].isin(['KOSPI', 'KOSDAQ'])].copy()
+    stocks['Code'] = stocks[code_col].astype(str).str.strip().str.replace(r'\.0$', '', regex=True).str.zfill(6)
+    stocks['Name'] = stocks['Name'].astype(str).str.strip()
+    stocks = stocks[stocks['Code'].str.fullmatch(r'\d{6}') & stocks['Name'].ne('')]
+    stocks = stocks[['Code', 'Name', 'Market']].drop_duplicates('Code')
+    if len(stocks) < 2000:
+        raise ValueError(f'종목 목록이 비정상적으로 적습니다: {len(stocks)}건')
+    return stocks.reset_index(drop=True)
+
+
 def universe():
-    stocks = fdr.StockListing('KRX')
-    code = 'Code' if 'Code' in stocks.columns else 'Symbol'
-    market = 'Market'
-    stocks = stocks[stocks[market].isin(['KOSPI','KOSDAQ'])].copy()
-    stocks[code] = stocks[code].astype(str).str.zfill(6)
-    return stocks.rename(columns={code:'Code'})[['Code','Name','Market']].drop_duplicates('Code')
+    """Try live listings; on upstream 404 use the previously cached universe."""
+    for market in ('KRX', 'KRX-DESC'):
+        try:
+            stocks = normalize_universe(fdr.StockListing(market))
+            # This file is committed by the companion workflow, for future outages.
+            stocks.to_csv(UNIVERSE_CACHE, index=False, encoding='utf-8-sig')
+            UNIVERSE_META.update(source=market, cached=False, count=len(stocks))
+            print(f'Universe listing: LIVE {market} ({len(stocks)} symbols)', flush=True)
+            return stocks
+        except Exception as exc:
+            print(f'WARNING: StockListing({market}) failed: {type(exc).__name__}: {exc}', flush=True)
+
+    # Persistent universe saved on the most recent successful live listing.
+    if UNIVERSE_CACHE.exists():
+        try:
+            stocks = normalize_universe(pd.read_csv(UNIVERSE_CACHE, dtype={'Code': str}))
+            UNIVERSE_META.update(source='data/universe.csv', cached=True, count=len(stocks))
+            print(f'WARNING: Using CACHED universe ({len(stocks)} symbols). New/delisted stocks may be missing.', flush=True)
+            return stocks
+        except Exception as exc:
+            print(f'WARNING: Saved universe unusable: {exc}', flush=True)
+
+    # One-time migration: old repositories do not yet contain universe.csv.
+    # At least preserve scored stocks; do not infer KOSPI/KOSDAQ for skipped rows.
+    existing = OUT / 'latest.csv'
+    if existing.exists():
+        try:
+            stocks = normalize_universe(pd.read_csv(existing, dtype={'code': str}).rename(
+                columns={'code': 'Code', 'name': 'Name', 'market': 'Market'}))
+            UNIVERSE_META.update(source='data/latest.csv (partial recovery)', cached=True, count=len(stocks))
+            print(f'WARNING: PARTIAL recovery from latest.csv ({len(stocks)} symbols). Previously skipped stocks are excluded until a live listing succeeds.', flush=True)
+            return stocks
+        except Exception as exc:
+            print(f'WARNING: Previous scan result unusable as universe: {exc}', flush=True)
+    raise RuntimeError('종목 목록 조회와 로컬 복구가 모두 실패했습니다. 기존 분석 결과는 보존됩니다.')
 
 def prepare_history(df):
     """Validate source records, dropping only explicit zero-volume/no-OHLC rows.
@@ -185,7 +237,7 @@ def save_prices(conn, code, df):
 
 
 def run():
-    print('BB scan v0.4.3-diagnostic started', flush=True)
+    print('BB scan v0.4.4-listing-fallback started', flush=True)
     stocks = universe()
     print(f'Universe: {len(stocks)} | workers={WORKERS}', flush=True)
     now = pd.Timestamp.now(tz='Asia/Seoul')
@@ -258,7 +310,8 @@ def run():
         'historical_only': sum(not bool(x.get('bad_price_on_latest_day')) for x in price_diagnostics),
     }
     (OUT/'status.json').write_text(json.dumps({
-        'version':'0.4.3-diagnostic', 'updated_at':now.isoformat(), 'universe':len(stocks),
+        'version':'0.4.4-listing-fallback', 'updated_at':now.isoformat(), 'universe':len(stocks),
+        'universe_source':UNIVERSE_META['source'], 'universe_cached':UNIVERSE_META['cached'],
         'processed':len(rows), 'errors':len(errors), 'skipped':len(skipped),
         'skip_reason_counts':reason_counts, 'price_diagnostic_summary':price_summary,
         'date_counts':dates, 'latest_data_date':latest_day,
