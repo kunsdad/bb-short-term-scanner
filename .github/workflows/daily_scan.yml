@@ -2,9 +2,18 @@ name: BB Daily Scanner
 
 on:
   workflow_dispatch:
+    inputs:
+      source:
+        description: 'manual=force scan, external=skip if today already completed'
+        required: false
+        default: manual
+        type: choice
+        options:
+          - manual
+          - external
   schedule:
-    - cron: '30 7 * * 1-5' # 16:30 KST (primary)
-    - cron: '30 8 * * 1-5' # 17:30 KST (backup; skips if today's scan completed)
+    - cron: '30 7 * * 1-5' # GitHub fallback, 16:30 KST
+    - cron: '30 8 * * 1-5' # GitHub fallback, 17:30 KST
 
 permissions:
   contents: write
@@ -23,42 +32,51 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Check whether backup scan is needed
+      - name: Check scan necessity (KST and freshness)
         id: check
         env:
           EVENT_NAME: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
+          REQUEST_SOURCE: ${{ inputs.source }}
         run: |
-          python - <<'PY'
+          python - <<'PYCODE'
           import json, os
-          from datetime import datetime
+          from datetime import datetime, time
           from pathlib import Path
           from zoneinfo import ZoneInfo
 
-          backup = (os.environ.get('EVENT_NAME') == 'schedule'
-                    and os.environ.get('SCHEDULE') == '30 8 * * 1-5')
-          today = datetime.now(ZoneInfo('Asia/Seoul')).date()
+          now = datetime.now(ZoneInfo('Asia/Seoul'))
+          today = now.date().isoformat()
+          event = os.environ.get('EVENT_NAME', '')
+          source = os.environ.get('REQUEST_SOURCE', '')
+          manual_force = event == 'workflow_dispatch' and source != 'external'
           run_scan = True
-          reason = 'Primary scheduled run or manual run'
-          if backup:
-              path = Path('data/status.json')
-              try:
-                  status = json.loads(path.read_text(encoding='utf-8'))
-                  stamp = datetime.fromisoformat(status['updated_at'])
-                  if stamp.tzinfo is None:
-                      raise ValueError('updated_at has no timezone')
-                  last_run = stamp.astimezone(ZoneInfo('Asia/Seoul')).date()
-                  if last_run == today:
-                      run_scan = False
-                      reason = f'Backup skipped: scan already completed on {today}'
-                  else:
-                      reason = f'Backup running: last completed scan was {last_run}'
-              except (OSError, ValueError, KeyError, TypeError) as exc:
-                  reason = f'Backup running: no valid completion timestamp ({exc})'
-          print(reason)
+          reason = 'Manual force-run' if manual_force else 'No successful current-day scan yet'
+
+          if not manual_force:
+              # Scheduled jobs delayed until the following morning should not
+              # overwrite the previous session using stale prices.
+              if now.weekday() >= 5 or now.time() < time(16, 10):
+                  run_scan = False
+                  reason = 'Skip: not a KST weekday after 16:10'
+              else:
+                  try:
+                      status = json.loads(Path('data/status.json').read_text(encoding='utf-8'))
+                      stamp = datetime.fromisoformat(status['updated_at'])
+                      if stamp.tzinfo is None:
+                          raise ValueError('updated_at lacks timezone')
+                      completed_today = stamp.astimezone(ZoneInfo('Asia/Seoul')).date().isoformat() == today
+                      fresh_today = status.get('latest_data_date') == today
+                      if completed_today and fresh_today:
+                          run_scan = False
+                          reason = 'Skip: completed and confirmed latest_data_date=' + today
+                      else:
+                          reason = f'Retry: completed_today={completed_today}, latest_data_date={status.get("latest_data_date")}'
+                  except (OSError, ValueError, KeyError, TypeError) as exc:
+                      reason = f'No valid prior scan: {exc}'
+          print(f'KST={now.isoformat()} event={event} source={source} -> {reason}', flush=True)
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
               out.write(f'run_scan={str(run_scan).lower()}\n')
-          PY
+          PYCODE
 
       - uses: actions/setup-python@v5
         if: steps.check.outputs.run_scan == 'true'
