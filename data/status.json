@@ -1,32 +1,32 @@
 {
   "version": "0.4.4-listing-fallback",
-  "updated_at": "2026-12-04T17:47:25.141871+09:00",
+  "updated_at": "2026-12-07T18:04:28.966363+09:00",
   "universe": 2624,
   "universe_source": "KRX",
   "universe_cached": false,
-  "processed": 2466,
+  "processed": 2467,
   "errors": 0,
-  "skipped": 158,
+  "skipped": 157,
   "skip_reason_counts": {
-    "최신 시세/거래량 비정상": 112,
+    "최신 시세/거래량 비정상": 111,
     "125거래일 미만": 24,
     "최근 20거래기록 내 비정상 시세": 21,
     "비거래일로 분류 불가한 가격 이상": 1
   },
   "price_diagnostic_summary": {
-    "affected_symbols": 130,
-    "recovered_historical_symbols": 99,
-    "latest_day_affected": 112,
+    "affected_symbols": 129,
+    "recovered_historical_symbols": 101,
+    "latest_day_affected": 111,
     "historical_only": 18
   },
   "date_counts": {
-    "2026-12-04": 2466
+    "2026-12-07": 2467
   },
-  "latest_data_date": "2026-12-04",
-  "scan_date_kst": "2026-12-04",
-  "source_latest_date": "2026-12-04",
+  "latest_data_date": "2026-12-07",
+  "scan_date_kst": "2026-12-07",
+  "source_latest_date": "2026-12-07",
   "source_date_counts": {
-    "2026-12-04": 2624
+    "2026-12-07": 2624
   },
   "source_empty_responses": 0,
   "current_day_data_available": true,
