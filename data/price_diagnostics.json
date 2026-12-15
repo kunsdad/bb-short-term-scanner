@@ -4,20 +4,35 @@
     "name": "아시아나항공",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 1,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 2,
     "bad_price_first_date": "2026-12-14",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 1,
-      "High": 1,
-      "Low": 1
+      "Open": 2,
+      "High": 2,
+      "Low": 2
     },
     "bad_price_samples": [
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 8550.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -38,11 +53,11 @@
     "name": "금양",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -50,21 +65,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 9900.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -112,6 +112,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 9900.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -132,33 +147,18 @@
     "name": "STX",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 62,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 63,
     "bad_price_first_date": "2026-09-14",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 62,
-      "High": 62,
-      "Low": 62
+      "Open": 63,
+      "High": 63,
+      "Low": 63
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 18360.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -218,6 +218,21 @@
           "Close": 18360.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 18360.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -226,8 +241,8 @@
     "name": "아이에스동서",
     "reason": "비거래일로 분류 불가한 가격 이상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-08-13",
     "bad_price_last_date": "2026-08-13",
@@ -260,11 +275,11 @@
     "name": "아이티켐",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -272,21 +287,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 21000.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -334,6 +334,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 21000.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -354,11 +369,11 @@
     "name": "엔케이젠바이오텍코리아",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -366,21 +381,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 3670.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -428,6 +428,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3670.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -448,11 +463,11 @@
     "name": "비덴트",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -460,21 +475,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 3320.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -522,6 +522,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3320.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -542,11 +557,11 @@
     "name": "큐에이드",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -554,21 +569,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 4080.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -616,6 +616,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 4080.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -636,11 +651,11 @@
     "name": "제이알글로벌리츠",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -648,21 +663,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1182.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -710,6 +710,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1182.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -730,33 +745,18 @@
     "name": "삼부토건",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 70,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 71,
     "bad_price_first_date": "2026-09-02",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 70,
-      "High": 70,
-      "Low": 70
+      "Open": 71,
+      "High": 71,
+      "Low": 71
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 5820.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -804,6 +804,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 5820.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -824,11 +839,11 @@
     "name": "옵티코어",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -836,21 +851,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 8450.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -898,6 +898,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 8450.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -918,11 +933,11 @@
     "name": "현대사료",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -930,21 +945,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 994.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -992,6 +992,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 994.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1012,33 +1027,18 @@
     "name": "엘브이엠씨홀딩스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 15,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 16,
     "bad_price_first_date": "2026-11-24",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 15,
-      "High": 15,
-      "Low": 15
+      "Open": 16,
+      "High": 16,
+      "Low": 16
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 922.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1086,6 +1086,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 922.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1106,11 +1121,11 @@
     "name": "DH오토넥스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1118,21 +1133,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 4200.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1180,6 +1180,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 4200.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1200,11 +1215,11 @@
     "name": "EDGC",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1212,21 +1227,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 741.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1274,6 +1274,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 741.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1294,11 +1309,11 @@
     "name": "버킷스튜디오",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1306,21 +1321,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1153.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1380,6 +1380,21 @@
           "Close": 1153.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1153.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -1388,8 +1403,8 @@
     "name": "피델릭스",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 30,
     "bad_price_first_date": "2026-10-29",
     "bad_price_last_date": "2026-12-09",
@@ -1482,16 +1497,16 @@
     "name": "엔켐",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 3,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 4,
     "bad_price_first_date": "2026-12-10",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 3,
-      "High": 3,
-      "Low": 3
+      "Open": 4,
+      "High": 4,
+      "Low": 4
     },
     "bad_price_samples": [
       {
@@ -1538,28 +1553,9 @@
           "Close": 6710.0,
           "Volume": 0.0
         }
-      }
-    ]
-  },
-  {
-    "code": "036690",
-    "name": "코맥스",
-    "reason": "최신 시세/거래량 비정상",
-    "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
-    "bad_price_on_latest_day": true,
-    "bad_price_columns": {
-      "Open": 125,
-      "High": 125,
-      "Low": 125
-    },
-    "bad_price_samples": [
+      },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1569,10 +1565,29 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 2885.0,
+          "Close": 6710.0,
           "Volume": 0.0
         }
-      },
+      }
+    ]
+  },
+  {
+    "code": "036690",
+    "name": "코맥스",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 125,
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 125,
+      "High": 125,
+      "Low": 125
+    },
+    "bad_price_samples": [
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1632,6 +1647,21 @@
           "Close": 2885.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2885.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -1640,8 +1670,8 @@
     "name": "영진약품",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-12-03",
     "bad_price_last_date": "2026-12-03",
@@ -1674,11 +1704,11 @@
     "name": "플래스크",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1686,21 +1716,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2370.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1748,6 +1763,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2370.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1768,33 +1798,18 @@
     "name": "모다이노칩",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 12,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 13,
     "bad_price_first_date": "2026-11-27",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 12,
-      "High": 12,
-      "Low": 12
+      "Open": 13,
+      "High": 13,
+      "Low": 13
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1376.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1842,6 +1857,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1376.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1862,11 +1892,11 @@
     "name": "KC코트렐",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1874,21 +1904,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 918.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -1936,6 +1951,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 918.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -1956,11 +1986,11 @@
     "name": "아스타",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -1968,21 +1998,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 6070.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2030,6 +2045,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 6070.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2050,33 +2080,18 @@
     "name": "씨씨에스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 89,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 90,
     "bad_price_first_date": "2026-08-05",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 89,
-      "High": 89,
-      "Low": 89
+      "Open": 90,
+      "High": 90,
+      "Low": 90
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2205.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2124,6 +2139,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2205.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2144,11 +2174,11 @@
     "name": "다원시스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2156,21 +2186,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2530.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2230,6 +2245,21 @@
           "Close": 2530.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2530.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -2238,8 +2268,8 @@
     "name": "나우IB",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 15,
     "bad_price_first_date": "2026-11-20",
     "bad_price_last_date": "2026-12-10",
@@ -2332,11 +2362,11 @@
     "name": "셀루메드",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2344,21 +2374,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1009.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2406,6 +2421,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1009.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2426,11 +2456,11 @@
     "name": "엔지켐생명과학",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2438,21 +2468,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 990.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2500,6 +2515,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 990.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2520,11 +2550,11 @@
     "name": "제일엠앤에스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2532,21 +2562,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 3935.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2594,6 +2609,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3935.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2614,33 +2644,18 @@
     "name": "한국유니온제약",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 72,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 73,
     "bad_price_first_date": "2026-08-31",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 72,
-      "High": 72,
-      "Low": 72
+      "Open": 73,
+      "High": 73,
+      "Low": 73
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 970.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2688,6 +2703,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 970.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2708,11 +2738,11 @@
     "name": "테라사이언스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2720,21 +2750,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 654.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2782,6 +2797,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 654.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2802,11 +2832,11 @@
     "name": "이오플로우",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2814,21 +2844,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1490.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2876,6 +2891,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1490.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2896,11 +2926,11 @@
     "name": "자이글",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -2908,21 +2938,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 5310.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -2970,6 +2985,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 5310.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -2990,11 +3020,11 @@
     "name": "이화공영",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3002,21 +3032,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2215.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3064,6 +3079,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2215.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3084,33 +3114,18 @@
     "name": "에이비온",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 62,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 63,
     "bad_price_first_date": "2026-09-14",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 62,
-      "High": 62,
-      "Low": 62
+      "Open": 63,
+      "High": 63,
+      "Low": 63
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 3380.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3158,6 +3173,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3380.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3178,11 +3208,11 @@
     "name": "성원에너텍",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3190,21 +3220,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 806.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3252,6 +3267,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 806.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3272,11 +3302,11 @@
     "name": "일진디스플",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3284,21 +3314,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 902.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3346,6 +3361,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 902.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3366,11 +3396,11 @@
     "name": "에스디생명공학",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3378,21 +3408,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 499.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3440,6 +3455,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 499.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3460,11 +3490,11 @@
     "name": "범양건영",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3472,21 +3502,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1935.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3534,6 +3549,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1935.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3554,11 +3584,11 @@
     "name": "대진첨단소재",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3566,21 +3596,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2825.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3628,6 +3643,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2825.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3648,11 +3678,11 @@
     "name": "시큐레터",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -3660,21 +3690,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 6550.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3722,6 +3737,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 6550.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3742,33 +3772,18 @@
     "name": "진원생명과학",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 99,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 100,
     "bad_price_first_date": "2026-07-22",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 99,
-      "High": 99,
-      "Low": 99
+      "Open": 100,
+      "High": 100,
+      "Low": 100
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2670.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3816,6 +3831,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2670.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3836,16 +3866,16 @@
     "name": "SM C&C",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 4,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 5,
     "bad_price_first_date": "2026-12-09",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 4,
-      "High": 4,
-      "Low": 4
+      "Open": 5,
+      "High": 5,
+      "Low": 5
     },
     "bad_price_samples": [
       {
@@ -3895,6 +3925,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 498.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -3915,33 +3960,18 @@
     "name": "젠큐릭스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 61,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 62,
     "bad_price_first_date": "2026-09-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 61,
-      "High": 61,
-      "Low": 61
+      "Open": 62,
+      "High": 62,
+      "Low": 62
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1957.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -3989,6 +4019,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1957.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4009,11 +4054,11 @@
     "name": "제이스코홀딩스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4021,21 +4066,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 521.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4083,6 +4113,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 521.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4103,11 +4148,11 @@
     "name": "대호에이엘",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4115,21 +4160,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2660.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4177,6 +4207,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2660.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4197,11 +4242,11 @@
     "name": "이엔플러스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4209,21 +4254,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 5110.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4271,6 +4301,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 5110.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4291,11 +4336,11 @@
     "name": "파라택시스코리아",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4303,21 +4348,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 416.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4377,6 +4407,21 @@
           "Close": 416.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 416.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -4385,8 +4430,8 @@
     "name": "썸에이지",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 2,
     "bad_price_first_date": "2026-12-01",
     "bad_price_last_date": "2026-12-03",
@@ -4434,11 +4479,11 @@
     "name": "엑시큐어하이트론",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4446,21 +4491,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 541.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4508,6 +4538,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 541.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4528,11 +4573,11 @@
     "name": "광명전기",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4540,21 +4585,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 932.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4602,6 +4632,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 932.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4622,33 +4667,18 @@
     "name": "티케이지애강",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
     "bad_price_first_date": "2026-10-23",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 38,
+      "High": 38,
+      "Low": 38
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 773.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4696,6 +4726,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 773.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4716,11 +4761,11 @@
     "name": "인크레더블버즈",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -4728,21 +4773,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 798.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4802,28 +4832,9 @@
           "Close": 798.0,
           "Volume": 0.0
         }
-      }
-    ]
-  },
-  {
-    "code": "050110",
-    "name": "캠시스",
-    "reason": "최신 시세/거래량 비정상",
-    "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 16,
-    "bad_price_first_date": "2026-09-14",
-    "bad_price_last_date": "2026-12-14",
-    "bad_price_on_latest_day": true,
-    "bad_price_columns": {
-      "Open": 16,
-      "High": 16,
-      "Low": 16
-    },
-    "bad_price_samples": [
+      },
       {
-        "date": "2026-10-01",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4833,10 +4844,29 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 5399.0,
+          "Close": 798.0,
           "Volume": 0.0
         }
-      },
+      }
+    ]
+  },
+  {
+    "code": "050110",
+    "name": "캠시스",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 17,
+    "bad_price_first_date": "2026-09-14",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 17,
+      "High": 17,
+      "Low": 17
+    },
+    "bad_price_samples": [
       {
         "date": "2026-10-02",
         "invalid_columns": [
@@ -4896,28 +4926,9 @@
           "Close": 6790.0,
           "Volume": 0.0
         }
-      }
-    ]
-  },
-  {
-    "code": "009190",
-    "name": "대양금속",
-    "reason": "최신 시세/거래량 비정상",
-    "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 34,
-    "bad_price_first_date": "2026-09-22",
-    "bad_price_last_date": "2026-12-14",
-    "bad_price_on_latest_day": true,
-    "bad_price_columns": {
-      "Open": 34,
-      "High": 34,
-      "Low": 34
-    },
-    "bad_price_samples": [
+      },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -4927,10 +4938,29 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 830.0,
+          "Close": 6790.0,
           "Volume": 0.0
         }
-      },
+      }
+    ]
+  },
+  {
+    "code": "009190",
+    "name": "대양금속",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 35,
+    "bad_price_first_date": "2026-09-22",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 35,
+      "High": 35,
+      "Low": 35
+    },
+    "bad_price_samples": [
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -4990,6 +5020,21 @@
           "Close": 830.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 830.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -4998,8 +5043,8 @@
     "name": "평화산업",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-11-23",
     "bad_price_last_date": "2026-11-23",
@@ -5032,8 +5077,8 @@
     "name": "오리엔트정공",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 15,
     "bad_price_first_date": "2026-11-23",
     "bad_price_last_date": "2026-12-11",
@@ -5126,16 +5171,16 @@
     "name": "에코글로우",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 4,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 5,
     "bad_price_first_date": "2026-12-09",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 4,
-      "High": 4,
-      "Low": 4
+      "Open": 5,
+      "High": 5,
+      "Low": 5
     },
     "bad_price_samples": [
       {
@@ -5185,6 +5230,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3150.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -5205,11 +5265,11 @@
     "name": "카이노스메드",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5217,21 +5277,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1087.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5279,6 +5324,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1087.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -5299,11 +5359,11 @@
     "name": "셀피글로벌",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5311,21 +5371,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 778.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5373,6 +5418,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 778.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -5393,11 +5453,11 @@
     "name": "유틸렉스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5405,21 +5465,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 959.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5467,6 +5512,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 959.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -5487,11 +5547,11 @@
     "name": "핸즈코퍼레이션",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5499,21 +5559,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1199.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5561,6 +5606,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1199.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -5581,11 +5641,11 @@
     "name": "세종메디칼",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5593,21 +5653,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 412.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5667,6 +5712,21 @@
           "Close": 412.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 412.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -5675,8 +5735,8 @@
     "name": "타임X AI",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 45,
     "bad_price_first_date": "2026-09-14",
     "bad_price_last_date": "2026-11-19",
@@ -5769,11 +5829,11 @@
     "name": "에스엘에스바이오",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5781,21 +5841,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1969.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -5855,6 +5900,21 @@
           "Close": 1969.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1969.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -5863,8 +5923,8 @@
     "name": "TS트릴리온",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 17,
     "bad_price_first_date": "2026-11-12",
     "bad_price_last_date": "2026-12-04",
@@ -5957,11 +6017,11 @@
     "name": "티에스넥스젠",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -5969,21 +6029,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1710.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6043,6 +6088,21 @@
           "Close": 1710.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1710.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -6051,8 +6111,8 @@
     "name": "미래아이앤지",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-12-07",
     "bad_price_last_date": "2026-12-07",
@@ -6085,8 +6145,8 @@
     "name": "덱스터",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 30,
     "bad_price_first_date": "2026-07-23",
     "bad_price_last_date": "2026-12-04",
@@ -6179,11 +6239,11 @@
     "name": "참엔지니어링",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -6191,21 +6251,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 5330.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6265,6 +6310,21 @@
           "Close": 5330.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 5330.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -6273,8 +6333,8 @@
     "name": "MH에탄올",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-12-11",
     "bad_price_last_date": "2026-12-11",
@@ -6307,33 +6367,18 @@
     "name": "빅텐츠",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 46,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 47,
     "bad_price_first_date": "2026-10-12",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 46,
-      "High": 46,
-      "Low": 46
+      "Open": 47,
+      "High": 47,
+      "Low": 47
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2345.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6393,6 +6438,21 @@
           "Close": 2345.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2345.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -6401,8 +6461,8 @@
     "name": "케이씨티",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 30,
     "bad_price_first_date": "2026-10-20",
     "bad_price_last_date": "2026-11-30",
@@ -6495,33 +6555,18 @@
     "name": "코퍼스코리아",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 21,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 22,
     "bad_price_first_date": "2026-11-16",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 21,
-      "High": 21,
-      "Low": 21
+      "Open": 22,
+      "High": 22,
+      "Low": 22
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1370.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6581,6 +6626,21 @@
           "Close": 1370.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1370.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -6589,16 +6649,16 @@
     "name": "한울앤제주",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 3,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 4,
     "bad_price_first_date": "2026-12-10",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 3,
-      "High": 3,
-      "Low": 3
+      "Open": 4,
+      "High": 4,
+      "Low": 4
     },
     "bad_price_samples": [
       {
@@ -6645,6 +6705,21 @@
           "Close": 796.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 796.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -6653,8 +6728,8 @@
     "name": "핌스",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 17,
     "bad_price_first_date": "2026-10-30",
     "bad_price_last_date": "2026-11-23",
@@ -6747,11 +6822,11 @@
     "name": "이스타코",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -6759,21 +6834,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 928.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6821,6 +6881,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 928.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -6841,33 +6916,18 @@
     "name": "듀오백",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 79,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 80,
     "bad_price_first_date": "2026-08-20",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 79,
-      "High": 79,
-      "Low": 79
+      "Open": 80,
+      "High": 80,
+      "Low": 80
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1622.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -6915,6 +6975,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1622.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -6935,11 +7010,11 @@
     "name": "롤링스톤",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -6947,21 +7022,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2290.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7009,6 +7069,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2290.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7029,33 +7104,18 @@
     "name": "대호특수강",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 21,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 22,
     "bad_price_first_date": "2026-11-16",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 21,
-      "High": 21,
-      "Low": 21
+      "Open": 22,
+      "High": 22,
+      "Low": 22
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 880.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7115,6 +7175,21 @@
           "Close": 880.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 880.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -7123,8 +7198,8 @@
     "name": "프리티",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 15,
     "bad_price_first_date": "2026-11-23",
     "bad_price_last_date": "2026-12-11",
@@ -7146,7 +7221,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 940.0,
+          "Close": 2824.0,
           "Volume": 0.0
         }
       },
@@ -7161,7 +7236,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 940.0,
+          "Close": 2824.0,
           "Volume": 0.0
         }
       },
@@ -7176,7 +7251,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 940.0,
+          "Close": 2824.0,
           "Volume": 0.0
         }
       },
@@ -7191,7 +7266,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 940.0,
+          "Close": 2824.0,
           "Volume": 0.0
         }
       },
@@ -7206,7 +7281,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 940.0,
+          "Close": 2824.0,
           "Volume": 0.0
         }
       }
@@ -7217,33 +7292,18 @@
     "name": "디에이치엑스컴퍼니",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 82,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 83,
     "bad_price_first_date": "2026-08-14",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 82,
-      "High": 82,
-      "Low": 82
+      "Open": 83,
+      "High": 83,
+      "Low": 83
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 6930.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7303,6 +7363,21 @@
           "Close": 6930.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 6930.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -7311,8 +7386,8 @@
     "name": "케이아이이",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-11-27",
     "bad_price_last_date": "2026-11-27",
@@ -7345,33 +7420,18 @@
     "name": "CSA 코스믹",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 7,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 8,
     "bad_price_first_date": "2026-12-04",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 7,
-      "High": 7,
-      "Low": 7
+      "Open": 8,
+      "High": 8,
+      "Low": 8
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 973.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7419,6 +7479,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 973.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7439,11 +7514,11 @@
     "name": "윌비스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -7451,21 +7526,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2620.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7513,6 +7573,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2620.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7533,11 +7608,11 @@
     "name": "KC그린홀딩스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -7545,21 +7620,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 756.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7607,6 +7667,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 756.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7627,11 +7702,11 @@
     "name": "미래에셋비전스팩7호",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -7639,21 +7714,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2055.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7701,6 +7761,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2055.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7721,11 +7796,11 @@
     "name": "피씨엘",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -7733,21 +7808,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 6040.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7795,6 +7855,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 6040.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7815,33 +7890,18 @@
     "name": "루멘스바이오스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 31,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 32,
     "bad_price_first_date": "2026-09-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 31,
-      "High": 31,
-      "Low": 31
+      "Open": 32,
+      "High": 32,
+      "Low": 32
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 599.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7889,6 +7949,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 599.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -7909,11 +7984,11 @@
     "name": "드래곤플라이",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -7921,21 +7996,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 973.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -7983,6 +8043,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 973.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8003,33 +8078,18 @@
     "name": "키움제11호스팩",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 63,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 64,
     "bad_price_first_date": "2026-09-11",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 63,
-      "High": 63,
-      "Low": 63
+      "Open": 64,
+      "High": 64,
+      "Low": 64
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2200.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8089,6 +8149,21 @@
           "Close": 2200.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2200.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -8097,8 +8172,8 @@
     "name": "한솔홈데코",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 1,
     "bad_price_first_date": "2026-11-23",
     "bad_price_last_date": "2026-11-23",
@@ -8131,11 +8206,11 @@
     "name": "셀레스트라",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -8143,21 +8218,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 5250.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8205,6 +8265,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 5250.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8225,11 +8300,11 @@
     "name": "올리패스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -8237,21 +8312,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1651.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8299,6 +8359,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1651.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8319,16 +8394,16 @@
     "name": "크라우드웍스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 2,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 3,
     "bad_price_first_date": "2026-12-11",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 2,
-      "High": 2,
-      "Low": 2
+      "Open": 3,
+      "High": 3,
+      "Low": 3
     },
     "bad_price_samples": [
       {
@@ -8348,6 +8423,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 760.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8368,33 +8458,18 @@
     "name": "교보16호스팩",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 57,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 58,
     "bad_price_first_date": "2026-09-21",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 57,
-      "High": 57,
-      "Low": 57
+      "Open": 58,
+      "High": 58,
+      "Low": 58
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2065.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8442,6 +8517,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2065.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8462,11 +8552,11 @@
     "name": "중앙오션",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -8474,21 +8564,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2295.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8536,6 +8611,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2295.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8556,33 +8646,18 @@
     "name": "하이드로리튬",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 26,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 27,
     "bad_price_first_date": "2026-11-09",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 26,
-      "High": 26,
-      "Low": 26
+      "Open": 27,
+      "High": 27,
+      "Low": 27
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 219.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8630,6 +8705,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 219.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8650,11 +8740,11 @@
     "name": "삼영이엔씨",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -8662,21 +8752,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 764.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8724,6 +8799,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 764.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8744,33 +8834,18 @@
     "name": "뉴인텍",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
     "bad_price_first_date": "2026-10-23",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 38,
+      "High": 38,
+      "Low": 38
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 544.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8818,6 +8893,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 544.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8838,11 +8928,11 @@
     "name": "알파AI",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -8850,21 +8940,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 520.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -8912,6 +8987,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 520.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8928,24 +9018,24 @@
     ]
   },
   {
-    "code": "305090",
-    "name": "마이크로디지탈",
+    "code": "270520",
+    "name": "앱튼",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 68,
-    "bad_price_first_date": "2026-09-04",
-    "bad_price_last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 1,
+    "bad_price_first_date": "2026-12-15",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 68,
-      "High": 68,
-      "Low": 68
+      "Open": 1,
+      "High": 1,
+      "Low": 1
     },
     "bad_price_samples": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -8955,10 +9045,29 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 538.0,
+          "Close": 254.0,
           "Volume": 0.0
         }
-      },
+      }
+    ]
+  },
+  {
+    "code": "305090",
+    "name": "마이크로디지탈",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 69,
+    "bad_price_first_date": "2026-09-04",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 69,
+      "High": 69,
+      "Low": 69
+    },
+    "bad_price_samples": [
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9006,6 +9115,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 538.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9026,11 +9150,11 @@
     "name": "케이이엠텍",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -9038,21 +9162,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1650.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9100,6 +9209,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1650.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9120,33 +9244,18 @@
     "name": "다이나믹디자인",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 96,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 97,
     "bad_price_first_date": "2026-07-27",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 96,
-      "High": 96,
-      "Low": 96
+      "Open": 97,
+      "High": 97,
+      "Low": 97
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2240.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9194,6 +9303,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2240.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9214,33 +9338,18 @@
     "name": "키움제10호스팩",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 31,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 32,
     "bad_price_first_date": "2026-11-02",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 31,
-      "High": 31,
-      "Low": 31
+      "Open": 32,
+      "High": 32,
+      "Low": 32
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 2195.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9300,6 +9409,21 @@
           "Close": 2195.0,
           "Volume": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 2195.0,
+          "Volume": 0.0
+        }
       }
     ]
   },
@@ -9308,8 +9432,8 @@
     "name": "유진스팩10호",
     "reason": "최근 20거래기록 내 비정상 시세",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 106,
     "bad_price_first_date": "2026-07-01",
     "bad_price_last_date": "2026-12-03",
@@ -9402,16 +9526,16 @@
     "name": "더코디",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 4,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 5,
     "bad_price_first_date": "2026-12-09",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 4,
-      "High": 4,
-      "Low": 4
+      "Open": 5,
+      "High": 5,
+      "Low": 5
     },
     "bad_price_samples": [
       {
@@ -9461,6 +9585,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1699.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9481,33 +9620,18 @@
     "name": "세진티에스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 50,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 51,
     "bad_price_first_date": "2026-09-28",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 50,
-      "High": 50,
-      "Low": 50
+      "Open": 51,
+      "High": 51,
+      "Low": 51
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1031.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9567,43 +9691,9 @@
           "Close": 1031.0,
           "Volume": 0.0
         }
-      }
-    ]
-  },
-  {
-    "code": "087260",
-    "name": "모바일어플라이언스",
-    "reason": "최신 시세/거래량 비정상",
-    "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 100,
-    "bad_price_first_date": "2026-07-21",
-    "bad_price_last_date": "2026-12-14",
-    "bad_price_on_latest_day": true,
-    "bad_price_columns": {
-      "Open": 100,
-      "High": 100,
-      "Low": 100
-    },
-    "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 247.0,
-          "Volume": 0.0
-        }
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9613,52 +9703,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 247.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 247.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-11",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 247.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 247.0,
+          "Close": 1031.0,
           "Volume": 0.0
         }
       }
@@ -9669,33 +9714,18 @@
     "name": "에이엔피",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
     "bad_price_first_date": "2026-08-10",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 38,
+      "High": 38,
+      "Low": 38
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 171.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9743,6 +9773,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 171.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9759,24 +9804,24 @@
     ]
   },
   {
-    "code": "035620",
-    "name": "바른손이앤에이",
+    "code": "087260",
+    "name": "모바일어플라이언스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
-    "bad_price_first_date": "2026-10-23",
-    "bad_price_last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 101,
+    "bad_price_first_date": "2026-07-21",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 101,
+      "High": 101,
+      "Low": 101
     },
     "bad_price_samples": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "invalid_columns": [
           "Open",
           "High",
@@ -9786,10 +9831,89 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 418.0,
+          "Close": 247.0,
           "Volume": 0.0
         }
       },
+      {
+        "date": "2026-12-10",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 247.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 247.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 247.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 247.0,
+          "Volume": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "code": "035620",
+    "name": "바른손이앤에이",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
+    "bad_price_first_date": "2026-10-23",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 38,
+      "High": 38,
+      "Low": 38
+    },
+    "bad_price_samples": [
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9837,6 +9961,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 418.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9857,33 +9996,18 @@
     "name": "형지글로벌",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
     "bad_price_first_date": "2026-10-23",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 38,
+      "High": 38,
+      "Low": 38
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 301.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -9931,6 +10055,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 301.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -9951,11 +10090,11 @@
     "name": "투비소프트",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -9963,21 +10102,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 596.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10025,6 +10149,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 596.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10045,33 +10184,18 @@
     "name": "아이스크림에듀",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 37,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 38,
     "bad_price_first_date": "2026-10-23",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 37,
-      "High": 37,
-      "Low": 37
+      "Open": 38,
+      "High": 38,
+      "Low": 38
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 527.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10119,6 +10243,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 527.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10139,33 +10278,18 @@
     "name": "에스아이리소스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 71,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 72,
     "bad_price_first_date": "2026-09-01",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 71,
-      "High": 71,
-      "Low": 71
+      "Open": 72,
+      "High": 72,
+      "Low": 72
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 940.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10213,6 +10337,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 940.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10233,11 +10372,11 @@
     "name": "스코넥",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -10245,21 +10384,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 327.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10307,6 +10431,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 327.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10327,33 +10466,18 @@
     "name": "주연테크",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 54,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 55,
     "bad_price_first_date": "2026-07-21",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 54,
-      "High": 54,
-      "Low": 54
+      "Open": 55,
+      "High": 55,
+      "Low": 55
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 436.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10401,6 +10525,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 436.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10421,33 +10560,18 @@
     "name": "핀텔",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 51,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 52,
     "bad_price_first_date": "2026-10-01",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 51,
-      "High": 51,
-      "Low": 51
+      "Open": 52,
+      "High": 52,
+      "Low": 52
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 409.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10495,6 +10619,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 409.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10515,11 +10654,11 @@
     "name": "KD",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -10527,21 +10666,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 205.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10589,6 +10713,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 205.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10609,11 +10748,11 @@
     "name": "캐리",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -10621,21 +10760,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 468.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10683,6 +10807,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 468.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10703,33 +10842,18 @@
     "name": "SHD",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 53,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 54,
     "bad_price_first_date": "2026-06-26",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 53,
-      "High": 53,
-      "Low": 53
+      "Open": 54,
+      "High": 54,
+      "Low": 54
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 3925.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10777,6 +10901,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 3925.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10797,11 +10936,11 @@
     "name": "아이톡시",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
     "bad_price_days": 125,
-    "bad_price_first_date": "2026-06-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_first_date": "2026-06-16",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
       "Open": 125,
@@ -10809,21 +10948,6 @@
       "Low": 125
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 312.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10871,6 +10995,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 312.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -10891,33 +11030,18 @@
     "name": "케이엠제약",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 61,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 62,
     "bad_price_first_date": "2026-09-15",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 61,
-      "High": 61,
-      "Low": 61
+      "Open": 62,
+      "High": 62,
+      "Low": 62
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 698.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -10977,43 +11101,9 @@
           "Close": 698.0,
           "Volume": 0.0
         }
-      }
-    ]
-  },
-  {
-    "code": "025870",
-    "name": "신라에스지",
-    "reason": "최신 시세/거래량 비정상",
-    "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 61,
-    "bad_price_first_date": "2026-09-15",
-    "bad_price_last_date": "2026-12-14",
-    "bad_price_on_latest_day": true,
-    "bad_price_columns": {
-      "Open": 61,
-      "High": 61,
-      "Low": 61
-    },
-    "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1059.0,
-          "Volume": 0.0
-        }
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11023,52 +11113,7 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 1059.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-10",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1059.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-11",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1059.0,
-          "Volume": 0.0
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1059.0,
+          "Close": 698.0,
           "Volume": 0.0
         }
       }
@@ -11079,33 +11124,18 @@
     "name": "모아데이타",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 38,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 39,
     "bad_price_first_date": "2026-10-20",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 38,
-      "High": 38,
-      "Low": 38
+      "Open": 39,
+      "High": 39,
+      "Low": 39
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 521.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11153,6 +11183,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 521.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11169,24 +11214,24 @@
     ]
   },
   {
-    "code": "011080",
-    "name": "형지I&C",
+    "code": "025870",
+    "name": "신라에스지",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 17,
-    "bad_price_first_date": "2026-11-20",
-    "bad_price_last_date": "2026-12-14",
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 62,
+    "bad_price_first_date": "2026-09-15",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 17,
-      "High": 17,
-      "Low": 17
+      "Open": 62,
+      "High": 62,
+      "Low": 62
     },
     "bad_price_samples": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "invalid_columns": [
           "Open",
           "High",
@@ -11196,10 +11241,89 @@
           "Open": 0.0,
           "High": 0.0,
           "Low": 0.0,
-          "Close": 523.0,
+          "Close": 1059.0,
           "Volume": 0.0
         }
       },
+      {
+        "date": "2026-12-10",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1059.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1059.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1059.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1059.0,
+          "Volume": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "code": "011080",
+    "name": "형지I&C",
+    "reason": "최신 시세/거래량 비정상",
+    "rows": 200,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 18,
+    "bad_price_first_date": "2026-11-20",
+    "bad_price_last_date": "2026-12-15",
+    "bad_price_on_latest_day": true,
+    "bad_price_columns": {
+      "Open": 18,
+      "High": 18,
+      "Low": 18
+    },
+    "bad_price_samples": [
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11247,6 +11371,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 523.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11267,33 +11406,18 @@
     "name": "한주에이알티",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 47,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 48,
     "bad_price_first_date": "2026-10-08",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 47,
-      "High": 47,
-      "Low": 47
+      "Open": 48,
+      "High": 48,
+      "Low": 48
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 599.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11341,6 +11465,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 599.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11361,33 +11500,18 @@
     "name": "모아라이프플러스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 22,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 23,
     "bad_price_first_date": "2026-11-13",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 22,
-      "High": 22,
-      "Low": 22
+      "Open": 23,
+      "High": 23,
+      "Low": 23
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 117.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11435,6 +11559,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 117.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11455,33 +11594,18 @@
     "name": "골드앤에스",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 59,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 60,
     "bad_price_first_date": "2026-09-17",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 59,
-      "High": 59,
-      "Low": 59
+      "Open": 60,
+      "High": 60,
+      "Low": 60
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 384.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11529,6 +11653,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 384.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11549,33 +11688,18 @@
     "name": "대호특수강우",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 21,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 22,
     "bad_price_first_date": "2026-11-16",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 21,
-      "High": 21,
-      "Low": 21
+      "Open": 22,
+      "High": 22,
+      "Low": 22
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 1300.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11623,6 +11747,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 1300.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
@@ -11643,33 +11782,18 @@
     "name": "에이에프더블류",
     "reason": "최신 시세/거래량 비정상",
     "rows": 200,
-    "first_date": "2026-02-23",
-    "last_date": "2026-12-14",
-    "bad_price_days": 50,
+    "first_date": "2026-02-24",
+    "last_date": "2026-12-15",
+    "bad_price_days": 51,
     "bad_price_first_date": "2026-09-22",
-    "bad_price_last_date": "2026-12-14",
+    "bad_price_last_date": "2026-12-15",
     "bad_price_on_latest_day": true,
     "bad_price_columns": {
-      "Open": 50,
-      "High": 50,
-      "Low": 50
+      "Open": 51,
+      "High": 51,
+      "Low": 51
     },
     "bad_price_samples": [
-      {
-        "date": "2026-12-08",
-        "invalid_columns": [
-          "Open",
-          "High",
-          "Low"
-        ],
-        "ohlcv": {
-          "Open": 0.0,
-          "High": 0.0,
-          "Low": 0.0,
-          "Close": 37.0,
-          "Volume": 0.0
-        }
-      },
       {
         "date": "2026-12-09",
         "invalid_columns": [
@@ -11717,6 +11841,21 @@
       },
       {
         "date": "2026-12-14",
+        "invalid_columns": [
+          "Open",
+          "High",
+          "Low"
+        ],
+        "ohlcv": {
+          "Open": 0.0,
+          "High": 0.0,
+          "Low": 0.0,
+          "Close": 37.0,
+          "Volume": 0.0
+        }
+      },
+      {
+        "date": "2026-12-15",
         "invalid_columns": [
           "Open",
           "High",
