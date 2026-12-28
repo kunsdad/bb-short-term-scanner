@@ -1,16 +1,16 @@
 {
   "version": "0.4.4-listing-fallback",
-  "updated_at": "2026-12-28T10:11:06.738333+09:00",
+  "updated_at": "2026-12-28T20:43:22.949946+09:00",
   "universe": 2622,
   "universe_source": "KRX",
   "universe_cached": false,
-  "processed": 2451,
+  "processed": 2454,
   "errors": 0,
-  "skipped": 171,
+  "skipped": 168,
   "skip_reason_counts": {
-    "최신 시세/거래량 비정상": 123,
+    "최신 시세/거래량 비정상": 119,
     "125거래일 미만": 26,
-    "최근 20거래기록 내 비정상 시세": 21,
+    "최근 20거래기록 내 비정상 시세": 22,
     "비거래일로 분류 불가한 가격 이상": 1
   },
   "price_diagnostic_summary": {
@@ -20,7 +20,7 @@
     "historical_only": 20
   },
   "date_counts": {
-    "2026-12-28": 2451
+    "2026-12-28": 2454
   },
   "latest_data_date": "2026-12-28",
   "scan_date_kst": "2026-12-28",
@@ -30,7 +30,7 @@
   },
   "source_empty_responses": 0,
   "current_day_data_available": true,
-  "eligible": 1,
+  "eligible": 0,
   "workers": 4,
   "note": "0 OHLC·0 거래량 기록은 최근 20개 기록 밖에서만 제거. 거래정지/재개 종목은 별도 검증 필요. 최신 날짜는 종목 데이터 중 최대 날짜 기준이며 공식 거래일 검증은 별도 필요. 업종 상대강도 미측정."
 }
